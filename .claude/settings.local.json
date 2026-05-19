@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(iconv -f utf-8 -t utf-8)",
+      "Bash(output/)",
+      "Bash(output/mfd_profile.png)",
+      "Bash(del \"C:\\\\Projects-Luis-Suarez-2026\\\\gossip-proj-scraper\\\\src\\\\_add_summary.py\")"
+    ]
+  }
+}
